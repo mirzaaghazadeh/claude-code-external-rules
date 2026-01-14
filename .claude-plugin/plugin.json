@@ -1,0 +1,34 @@
+{
+  "name": "external-rules",
+  "description": "Import and use rules from other AI coding assistants (Cursor, Windsurf, Copilot, Aider) in Claude Code",
+  "version": "1.0.0",
+  "author": {
+    "name": "mirzaaghazadeh",
+    "email": "mirzaaghazadeh@users.noreply.github.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/mirzaaghazadeh/claude-code-external-rules",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mirzaaghazadeh/claude-code-external-rules.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mirzaaghazadeh/claude-code-external-rules/issues"
+  },
+  "keywords": [
+    "rules",
+    "cursor",
+    "windsurf",
+    "copilot",
+    "aider",
+    "productivity",
+    "ai-ide"
+  ],
+  "category": "productivity",
+  "engines": {
+    "claude-code": ">=1.0.0"
+  },
+  "requirements": {
+    "python": ">=3.8"
+  }
+}

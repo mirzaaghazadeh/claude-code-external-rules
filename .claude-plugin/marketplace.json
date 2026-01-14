@@ -1,0 +1,32 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-code-external-rules",
+  "description": "Import and use rules from other AI coding assistants (Cursor, Windsurf, Copilot, Aider) in Claude Code",
+  "owner": {
+    "name": "mirzaaghazadeh",
+    "email": "mirzaaghazadeh@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "name": "external-rules",
+      "description": "Import and use rules from other AI coding assistants (Cursor, Windsurf, Copilot, Aider) in Claude Code. Stop maintaining duplicate rule files - configure once and your rules are injected into every conversation automatically.",
+      "version": "1.0.0",
+      "author": {
+        "name": "mirzaaghazadeh",
+        "email": "mirzaaghazadeh@users.noreply.github.com"
+      },
+      "source": ".",
+      "category": "productivity",
+      "homepage": "https://github.com/mirzaaghazadeh/claude-code-external-rules",
+      "tags": [
+        "rules",
+        "cursor",
+        "windsurf",
+        "copilot",
+        "aider",
+        "ai-ide",
+        "cross-platform"
+      ]
+    }
+  ]
+}

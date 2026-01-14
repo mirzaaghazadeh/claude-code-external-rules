@@ -1,0 +1,16 @@
+{
+  "description": "Import rules from other AI IDEs (Cursor, Windsurf, Copilot, Aider) into Claude Code context",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ${CLAUDE_PLUGIN_ROOT}/hooks/inject_rules.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
