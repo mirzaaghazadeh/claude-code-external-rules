@@ -64,7 +64,7 @@ Add this marketplace to Claude Code, then install the plugin:
 
 ```bash
 # Add the marketplace
-/plugin marketplace add mirzaaghazadeh/claude-code-external-rules
+/plugin marketplace add https://gitlab.com/mirzaaghazadeh/claude-code-external-rules.git
 
 # Install the plugin
 /plugin install external-rules
@@ -75,7 +75,7 @@ Add this marketplace to Claude Code, then install the plugin:
 Install directly from this repository:
 
 ```bash
-/plugin install https://github.com/mirzaaghazadeh/claude-code-external-rules
+/plugin install https://github.com/mirzaaghazadeh/claude-code-external-rules.git
 ```
 
 ### Option 3: Manual Installation
